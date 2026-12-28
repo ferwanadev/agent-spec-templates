@@ -41,3 +41,7 @@ These files do not prevent every bug. They help the agent build the right thing 
 
 ---
 By Mohammed Ferwana, [@dev_hammoud](https://instagram.com/dev_hammoud)
+
+Mohammed Ferwana, Backend Engineer
+
+https://ferwanadev.vercel.app
