@@ -40,7 +40,7 @@ These files do not prevent every bug. They help the agent build the right thing 
 عبّي الملفات من 1 لـ 6 بالترتيب، وبعدين AGENTS.md، وبعدين خلي AI ثاني يراجعها بملف REVIEW_PROMPT.md قبل أول سطر كود.
 
 ---
-By Mohammed Ferwana, [@dev_hammoud](https://instagram.com/dev_hammoud)
+By Mohammed Ferwana, [@ferwanadev](https://instagram.com/ferwanadev)
 
 Mohammed Ferwana, Backend Engineer
 
